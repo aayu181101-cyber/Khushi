@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ikigai | The Japanese Secret</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+
+<body>
+    <nav>
+        <div class="logo">IKIGAI</div>
+        <div class="nav-links">
+            <a href="index.html">Home</a>
+            <a href="about.html">About Me</a>
+        </div>
+    </nav>
+
+    <header class="hero">
+        <div class="circle-bg circle-1"></div>
+        <div class="circle-bg circle-2"></div>
+
+        <div class="hero-content">
+            <h1 class="hero-title">Discover Your<br>Reason for Being</h1>
+            <h2 class="hero-subtitle">The Japanese Secret to a Long and Happy Life</h2>
+            <p style="margin-bottom: 2rem; color: #555;">
+                "Only staying active will make you want to live a hundred years."
+            </p>
+            <a href="#summary" class="next-btn"
+                style="background: var(--primary-color); color: var(--text-color);">Explore</a>
+        </div>
+
+        <div class="hero-image">
+            <img src="book_cover.png" alt="Ikigai Book Cover" class="book-cover">
+        </div>
+    </header>
+
+    <section id="summary" class="summary">
+        <h3>A Gentle Guide to Purpose</h3>
+        <br>
+        <p>
+            Ikigai reveals the secrets of the Japanese village with the world's longest-living people.
+            It teaches us that happiness is not found in the extraordinary, but in the quiet joy of doing what you love,
+            surrounded by those you love. It is the art of finding flow in the everyday.
+        </p>
+    </section>
+
+    <section id="themes" class="themes">
+        <div class="theme-card">
+            <i class="fas fa-seedling theme-icon"></i>
+            <h4 class="theme-title">Longevity</h4>
+            <p>Nurturing the body and mind for a long, healthy life.</p>
+        </div>
+        <div class="theme-card">
+            <i class="fas fa-water theme-icon"></i>
+            <h4 class="theme-title">Flow</h4>
+            <p>Immersing yourself completely in the tasks you love.</p>
+        </div>
+        <div class="theme-card">
+            <i class="fas fa-users theme-icon"></i>
+            <h4 class="theme-title">Community</h4>
+            <p>The importance of deep connections and friendship.</p>
+        </div>
+        <div class="theme-card">
+            <i class="fas fa-bullseye theme-icon"></i>
+            <h4 class="theme-title">Purpose</h4>
+            <p>Finding the intersection of passion, mission, and vocation.</p>
+        </div>
+    </section>
+
+    <section id="quote" class="quote-section">
+        <p class="quote-text">
+            "There is a passion inside you, a unique talent that gives meaning to your days and drives you to share the
+            best of yourself until the very end."
+        </p>
+    </section>
+
+    <footer>
+        <div class="music-control" id="music-control">
+            <i class="fas fa-music music-icon"></i>
+            <span>Play Ambience</span>
+        </div>
+        <a href="about.html" class="next-btn">Meet the Reader <i class="fas fa-arrow-right"></i></a>
+    </footer>
+
+    <!-- Placeholder for audio. User needs to add 'assets/bg-music.mp3' -->
+    <audio id="bg-music" loop>
+        <source src="bg-music.mp3" type="audio/mpeg">
+        Your browser does not support the audio element.
+    </audio>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
